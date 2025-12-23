@@ -1,0 +1,146 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Kronoterm Water Heat Pump Setup",
+        "description": "Enter your Water Cloud username and password",
+        "data": {
+          "username": "Water Cloud Username",
+          "password": "Water Cloud Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid username or password.",
+      "cannot_connect": "Cannot connect to Kronoterm Water Cloud. Check network and credentials.",
+      "unknown": "An unknown error occurred."
+    },
+    "abort": {
+      "already_configured": "Device is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Kronoterm Water Heat Pump Options",
+        "description": "Update your credentials or polling interval.",
+        "data": {
+          "username": "Water Cloud Username",
+          "password": "Water Cloud Password",
+          "scan_interval": "Update Interval (minutes)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid username or password.",
+      "cannot_connect": "Cannot connect to Kronoterm Water Cloud. Check network and credentials.",
+      "unknown": "An unknown error occurred."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "boiler_temperature": {
+        "name": "Boiler temperature"
+      },
+      "boiler_setpoint": {
+        "name": "Boiler setpoint"
+      },
+      "boiler_target_temp": {
+        "name": "Boiler target temperature"
+      },
+      "external_source_temperature": {
+        "name": "External source temperature"
+      },
+      "inlet_air_temperature": {
+        "name": "Inlet air temperature"
+      },
+      "boiler_eco_mode_temperature_offset": {
+        "name": "Boiler eco mode temperature offset"
+      },
+      "boiler_comfort_mode_temperature_offset": {
+        "name": "Boiler comfort mode temperature offset"
+      },
+      "boiler_minimum_temperature": {
+        "name": "Boiler minimum temperature"
+      },
+      "boiler_maximum_temperature": {
+        "name": "Boiler maximum temperature"
+      },
+      "operating_mode": {
+        "name": "Operating mode",
+        "state": {
+          "off": "Off",
+          "eco": "Eco",
+          "comfort": "Comfort",
+          "comfort_plus": "Comfort Plus",
+          "ext_source": "External source"
+        }
+      },
+      "active_program": {
+        "name": "Current Active Program",
+        "state": {
+          "off": "Off",
+          "eco": "Eco",
+          "comfort": "Comfort",
+          "comfort_plus": "Comfort Plus",
+          "ext_source": "External source"
+        }
+      },
+      "compressor_status": {
+        "name": "Compressor",
+        "state": {
+          "off": "Turned off",
+          "starting": "Starting",
+          "protection": "Turn off (protection)",
+          "on": "Running"
+        }
+      },
+      "heat_source_priority": {
+        "name": "Heat source priority",
+        "state": {
+          "heat_pump": "Heat pump",
+          "additional_source": "Additional source"
+        }
+      },
+      "additional_source_active": {
+        "name": "Additional source active",
+        "state": {
+          "off": "Inactive",
+          "electric_heater": "Electric heater",
+          "external_source": "External source"
+        }
+      },
+      "desired_additional_source": {
+        "name": "Desired additional source",
+        "state": {
+          "not_set": "Not set",
+          "electric_heater": "Electric heater",
+          "external_source": "External source"
+        }
+      }
+    },
+    "binary_sensor": {
+      "reserve_source_active": {
+        "name": "Reserve source"
+      },
+      "error_status": {
+        "name": "Error"
+      },
+      "warning_status": {
+        "name": "Warning"
+      },
+      "holiday_mode": {
+        "name": "Holiday mode"
+      },
+      "remote_activation_signal": {
+        "name": "Remote activation signal status"
+      },
+      "module_connected": {
+        "name": "Module connected"
+      },
+      "cloud_connected": {
+        "name": "Cloud connected"
+      }
+    }
+  }
+}

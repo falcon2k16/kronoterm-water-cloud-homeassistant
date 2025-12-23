@@ -1,0 +1,13 @@
+{
+  "domain": "kronoterm_water",
+  "name": "Kronoterm Water Cloud Integration",
+  "codeowners": ["@falcon2k16"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/falcon2k16/kronoterm-water-cloud-homeassistant",
+  "integration_type": "device",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/falcon2k16/kronoterm-water-cloud-homeassistant/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
