@@ -70,7 +70,7 @@ SENSOR_DEFINITIONS: List[SensorDefinition] = [
 # List of all enumeration sensors to be created.
 ENUM_SENSOR_DEFINITIONS: List[EnumSensorDefinition] = [
     EnumSensorDefinition(
-        ["BasicData", "default_mode"],
+        ["StatusBar", "default_mode"],
         "operating_mode",
         {
             "0": "off",
@@ -83,7 +83,7 @@ ENUM_SENSOR_DEFINITIONS: List[EnumSensorDefinition] = [
         "mdi:water-boiler",
     ),
     EnumSensorDefinition(
-        ["BasicData", "active_program"],
+        ["StatusBar", "active_program"],
         "active_program",
         {
             "0": "off",

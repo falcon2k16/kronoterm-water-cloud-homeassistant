@@ -88,11 +88,14 @@ class KronotermJsonBase(CoordinatorEntity):
 
     @property
     def available(self) -> bool:
-        """Available if the last update succeeded and coordinator data is present."""
+        """
+        Available if the last update succeeded and coordinator data is present.
+        Note: We don't check if _get_json_value() is None because some sensors
+        may legitimately return None as a value (e.g., when a feature is not active).
+        """
         return bool(
             self.coordinator.last_update_success
             and self.coordinator.data
-            and self._get_json_value() is not None
         )
 
     @property
