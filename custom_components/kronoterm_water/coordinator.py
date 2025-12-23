@@ -118,8 +118,12 @@ class KronotermCoordinator(DataUpdateCoordinator):
                             _LOGGER.info("Handshake successful. Session primed for HP ID: %s", data.get("hp_id"))
                             self._session_valid = True
                             return
+                        elif "result" in data and data["result"] == "success":
+                            _LOGGER.info("Reused existing valid session.")
+                            self._session_valid = True
+                            return
                         else:
-                            _LOGGER.warning("Handshake returned 200 but missing 'hp_id'. Response: %s", data)
+                            _LOGGER.info("Handshake returned 200 but missing 'hp_id' or 'result' which is unexpected. Response: %s", data)
                     except Exception:
                         _LOGGER.warning("Handshake returned 200 but invalid JSON.")
 
